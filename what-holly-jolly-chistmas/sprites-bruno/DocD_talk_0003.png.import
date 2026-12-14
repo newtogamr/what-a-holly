@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qofn4q00w88t"
-path="res://.godot/imported/MICHEAL_0001.png-6e2448d00b2f9a0a70ca607afe26f4ec.ctex"
+uid="uid://c32gwurekjs55"
+path="res://.godot/imported/DocD_talk_0003.png-88c3a3a3246de6e4d80c5e98f2c68aea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://MICHEAL_0001.png"
-dest_files=["res://.godot/imported/MICHEAL_0001.png-6e2448d00b2f9a0a70ca607afe26f4ec.ctex"]
+source_file="res://sprites-bruno/DocD_talk_0003.png"
+dest_files=["res://.godot/imported/DocD_talk_0003.png-88c3a3a3246de6e4d80c5e98f2c68aea.ctex"]
 
 [params]
 
