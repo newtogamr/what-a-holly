@@ -1,5 +1,32 @@
 [gd_scene format=3 uid="uid://c3licolsl1g37"]
 
+[ext_resource type="Texture2D" uid="uid://qofn4q00w88t" path="res://MICHEAL_0001.png" id="1_xhfnw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kpjcp"]
+atlas = ExtResource("1_xhfnw")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ldgsr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kpjcp")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_k2e4y"]
+radius = 15.828949
+
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1030285945]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=855129334]
+position = Vector2(319, 180)
+scale = Vector2(5.6875, 5.1458335)
+sprite_frames = SubResource("SpriteFrames_ldgsr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D" unique_id=698045931]
+position = Vector2(-0.35164833, 1.9433198)
+shape = SubResource("CircleShape2D_k2e4y")
